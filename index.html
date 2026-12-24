@@ -4,14 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sanskriti Lidoriya professional profile</title>
-<meta name="claude:search" content="Professional profile of Sanskriti Lidoriya, a spoken English and communication coach and founder of Sanskriti Presentation Skills in Bhopal. A one-page trainer profile to read or share, covering training experience, areas of specialisation, methodology, institutional and corporate services, vision and motto. Dusk navy and brass styling with a circular headshot with a voice waveform motif. Also a trainer bio, coach resume or corporate training brochure.">
+<meta name="claude:search" content="Professional profile of Sanskriti Lidoriya, a spoken English and communication coach and founder of Sanskriti Presentation Skills in Bhopal. A one-page trainer profile to read or share, covering training experience, areas of specialisation, methodology, institutional and corporate services, vision and motto. Dusk navy and brass styling with a circular headshot. Also a trainer bio, coach resume or corporate training brochure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: the page is about a voice, so the cover carries a still voice waveform and the
-   headshot sits in a fine brass ring. Navy bands alternate with paper sections;
-   brass is the only accent. Single theme by choice. */
+/* Layout idea: a clean dusk-navy cover with the name in large display type beside a brass-framed
+   headshot. Navy bands alternate with paper sections; brass is the only accent. Single theme. */
 :root {
   color-scheme: light;
   --dusk: #0f1626;
@@ -106,7 +105,7 @@ section { padding: 88px 0; }
   gap: 40px;
   align-items: center;
   padding-top: 64px;
-  padding-bottom: 150px;
+  padding-bottom: 88px;
 }
 .cover .kicker { color: var(--brass-light); }
 .cover h1 {
@@ -141,41 +140,27 @@ section { padding: 88px 0; }
 .founder::before { content: ""; width: 3px; align-self: stretch; background: var(--brass); border-radius: 2px; }
 .founder strong { display: block; color: #fff; font-size: 16px; font-weight: 600; }
 
-.portrait { position: relative; width: min(100%, 400px); aspect-ratio: 1; justify-self: center; }
-.portrait .ring { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: rgba(236, 212, 164, 0.5); stroke-width: 1.2; }
+.portrait { position: relative; width: min(100%, 340px); justify-self: center; }
 .portrait img {
-  position: absolute;
-  inset: 12.5%;
-  width: 75%;
-  height: 75%;
+  width: 100%;
+  aspect-ratio: 1;
   object-fit: cover;
+  outline: 1px solid rgba(236, 212, 164, 0.45);
+  outline-offset: 10px;
   border-radius: 50%;
   background: linear-gradient(180deg, #f1ebdd 0%, #cbbfa6 100%);
   border: 4px solid var(--brass);
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
 }
 
-/* voice waveform along the bottom of the cover */
-.wave {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  height: 110px;
-  display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  gap: 5px;
-  padding: 0 12px;
-  pointer-events: none;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
-}
-.wave i {
-  flex: 1 1 0;
-  max-width: 6px;
-  min-width: 2px;
-  border-radius: 3px 3px 0 0;
-  background: linear-gradient(180deg, var(--brass-light), rgba(185, 143, 77, 0.15));
-  transform-origin: bottom;
+.portrait figcaption {
+  margin-top: 34px;
+  text-align: center;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 19px;
+  line-height: 1.4;
+  color: var(--brass-light);
 }
 
 .rise { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
@@ -382,8 +367,10 @@ footer p { font-size: 14.5px; }
 @media (max-width: 900px) {
   section { padding: 64px 0; }
   .nav { display: none; }
-  .hero { grid-template-columns: 1fr; text-align: center; gap: 26px; padding-top: 36px; padding-bottom: 120px; }
-  .portrait { order: -1; width: min(78%, 300px); }
+  .hero { grid-template-columns: 1fr; text-align: center; gap: 26px; padding-top: 36px; padding-bottom: 60px; }
+  .portrait { display: contents; }
+  .portrait img { order: -1; width: min(60%, 230px); justify-self: center; margin-top: 10px; }
+  .portrait figcaption { margin-top: 6px; }
   .cover .kicker { justify-content: center; }
   .roles { justify-content: center; }
   .founder { justify-content: center; text-align: left; }
@@ -403,7 +390,6 @@ footer p { font-size: 14.5px; }
   .glance span { font-size: 12.5px; }
   .pull { padding: 28px 24px; }
   .panel, .spec > div { padding: 26px 22px 28px; }
-  .wave { height: 80px; gap: 4px; }
   .motto { margin-top: 56px; }
   footer .wrap { flex-direction: column; align-items: flex-start; }
 }
@@ -416,7 +402,7 @@ footer p { font-size: 14.5px; }
   .cover, .band, .spec-band, .glance, .panel.dark, footer { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .exp li, .spec > div, .steps li, .panel { break-inside: avoid; }
   section { padding: 40px 0; }
-  .wave, .nav { display: none; }
+  .nav { display: none; }
 }
 </style>
 </head>
@@ -448,12 +434,10 @@ footer p { font-size: 14.5px; }
     </div>
 
     <figure class="portrait rise d2">
-      <svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="172" /><circle cx="200" cy="200" r="194" stroke-dasharray="2 9" /></svg>
       <img src="headshot.png" width="460" height="460" alt="Headshot of Sanskriti Lidoriya.">
+      <figcaption>Every successful journey begins with a voice that dares to be heard.</figcaption>
     </figure>
   </div>
-
-  <div class="wave" id="wave" aria-hidden="true"></div>
 </header>
 
 <section class="glance" aria-label="At a glance">
@@ -665,18 +649,5 @@ footer p { font-size: 14.5px; }
   </div>
 </footer>
 
-<script>
-// Voice waveform: bars whose resting heights follow a few overlapped sine waves.
-(function () {
-  var wave = document.getElementById('wave');
-  var n = 90, html = '';
-  for (var i = 0; i < n; i++) {
-    var t = i / n;
-    var h = 22 + 34 * Math.abs(Math.sin(t * 9.4)) + 26 * Math.abs(Math.sin(t * 23 + 1.3)) + 18 * Math.abs(Math.sin(t * 51));
-    html += '<i style="height:' + Math.min(100, h).toFixed(0) + '%"></i>';
-  }
-  wave.innerHTML = html;
-})();
-</script>
 </body>
 </html>
