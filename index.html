@@ -4,308 +4,526 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sanskriti Lidoriya professional profile</title>
-<meta name="claude:search" content="Professional profile of Sanskriti Lidoriya, a spoken English and communication coach and founder of Sanskriti Presentation Skills in Bhopal. A one-page trainer profile to read or share, covering training experience, areas of specialisation, methodology, institutional and corporate services, vision and motto. Dusk navy and brass styling with a circular headshot. Also a trainer bio, coach resume or corporate training brochure.">
+<meta name="claude:search" content="Professional profile of Sanskriti Lidoriya, a spoken English and communication coach and founder of Sanskriti Presentation Skills in Bhopal. A one-page trainer profile to read or share, covering training experience, areas of specialisation, methodology, institutional and corporate services, vision and motto. Dusk navy and brass styling with a circular headshot with a voice waveform motif. Also a trainer bio, coach resume or corporate training brochure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: a dusk-navy cover band taken from the portrait's skyline, then a calm paper
-   sheet with a narrow label column on the left and content on the right. Single theme. */
+/* Layout idea: the page is about a voice, so the cover carries a still voice waveform and the
+   headshot sits in a fine brass ring. Navy bands alternate with paper sections;
+   brass is the only accent. Single theme by choice. */
 :root {
   color-scheme: light;
-  --dusk: #121a2b;        /* the evening sky behind the portrait */
-  --dusk-soft: #1d2940;
-  --brass: #b28d52;       /* the lettering of the quote */
-  --brass-light: #e6cfa2;
-  --paper: #f5f4f0;
+  --dusk: #0f1626;
+  --dusk-2: #18223a;
+  --brass: #b98f4d;
+  --brass-light: #ecd4a4;
+  --paper: #f6f3ec;
+  --sand: #ece5d6;
   --sheet: #ffffff;
-  --ink: #1a2130;
-  --muted: #5b6475;
-  --rule: #dcd8ce;
-  --display: "Newsreader", "Iowan Old Style", Georgia, serif;
-  --body: "Hanken Grotesk", "Segoe UI", system-ui, sans-serif;
+  --ink: #171e2e;
+  --muted: #5d6676;
+  --rule: #ddd6c6;
+  --display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --body: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
   font-family: var(--body);
   font-size: 16px;
-  line-height: 1.6;
+  line-height: 1.65;
 }
-img { max-width: 100%; height: auto; display: block; }
+img, svg { max-width: 100%; display: block; }
+img { height: auto; }
 h1, h2, h3, p, ul, ol, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 h1, h2, h3 { text-wrap: balance; }
-.wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--brass-light); outline-offset: 4px; border-radius: 4px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: 28px; padding-right: 28px; }
 
-/* Cover */
-.cover { background: var(--dusk); color: #eef0f4; }
-.cover .wrap {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 48px;
+.kicker {
+  display: inline-flex;
   align-items: center;
-  padding-top: 56px;
-  padding-bottom: 56px;
-}
-.eyebrow {
+  gap: 12px;
   font-size: 12.5px;
-  font-weight: 600;
-  letter-spacing: 0.16em;
+  font-weight: 700;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
+  color: var(--brass);
+}
+.kicker::before { content: ""; width: 34px; height: 1.5px; background: currentColor; }
+.section-title {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(32px, 4.6vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  margin-top: 14px;
+}
+.section-title em { font-style: italic; color: var(--brass); }
+section { padding: 88px 0; }
+
+/* ---------- Cover ---------- */
+.cover {
+  position: relative;
+  overflow: hidden;
+  color: #eef0f5;
+  background:
+    radial-gradient(900px 520px at 82% 30%, rgba(185, 143, 77, 0.20), transparent 62%),
+    radial-gradient(700px 500px at 0% 100%, rgba(60, 84, 140, 0.35), transparent 60%),
+    var(--dusk);
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-top: 26px;
+}
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 600; font-size: 15px; }
+.brand .mono {
+  width: 40px; height: 40px;
+  display: grid; place-items: center;
+  border: 1.5px solid var(--brass);
+  border-radius: 50%;
+  font-family: var(--display);
+  font-style: italic;
+  font-size: 17px;
   color: var(--brass-light);
 }
+.nav { display: flex; gap: 28px; font-size: 14px; }
+.nav a { text-decoration: none; color: #c9cfdc; padding: 6px 0; border-bottom: 1.5px solid transparent; transition: color .2s, border-color .2s; }
+.nav a:hover { color: #fff; border-color: var(--brass); }
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: 40px;
+  align-items: center;
+  padding-top: 64px;
+  padding-bottom: 150px;
+}
+.cover .kicker { color: var(--brass-light); }
 .cover h1 {
   font-family: var(--display);
   font-weight: 500;
-  font-size: clamp(42px, 6.4vw, 72px);
-  line-height: 1.02;
-  letter-spacing: -0.01em;
-  margin-top: 18px;
+  font-size: clamp(54px, 9.2vw, 118px);
+  line-height: 0.94;
+  letter-spacing: -0.025em;
+  margin-top: 22px;
 }
-.cover .title {
-  font-family: var(--display);
+.cover h1 em {
+  display: block;
   font-style: italic;
-  font-size: clamp(20px, 2.4vw, 25px);
-  line-height: 1.3;
-  color: var(--brass-light);
-  margin-top: 16px;
+  font-weight: 400;
+  background: linear-gradient(100deg, #f3dfb6 0%, #c79c57 55%, #f0d9aa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.12em;
 }
-.roles {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 10px;
-  margin-top: 28px;
-}
+.cover .title { font-size: clamp(18px, 2vw, 22px); font-weight: 500; margin-top: 22px; color: #fff; }
+.roles { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 .roles li {
-  border: 1px solid rgba(230, 207, 162, 0.38);
+  border: 1px solid rgba(236, 212, 164, 0.35);
+  background: rgba(255, 255, 255, 0.04);
   border-radius: 999px;
-  padding: 6px 14px;
-  font-size: 14px;
-  color: #e8eaf0;
+  padding: 7px 16px;
+  font-size: 13.5px;
+  color: #e6e9f0;
 }
-.founder {
-  margin-top: 32px;
-  padding-top: 20px;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
-  font-size: 15px;
-  color: #c5cad6;
-}
-.founder strong { display: block; color: #fff; font-weight: 600; font-size: 16.5px; }
-.portrait { justify-self: center; width: min(100%, 330px); }
+.founder { display: flex; align-items: center; gap: 14px; margin-top: 34px; font-size: 14.5px; color: #c3c9d6; }
+.founder::before { content: ""; width: 3px; align-self: stretch; background: var(--brass); border-radius: 2px; }
+.founder strong { display: block; color: #fff; font-size: 16px; font-weight: 600; }
+
+.portrait { position: relative; width: min(100%, 400px); aspect-ratio: 1; justify-self: center; }
+.portrait .ring { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: rgba(236, 212, 164, 0.5); stroke-width: 1.2; }
 .portrait img {
-  width: 100%;
-  aspect-ratio: 1;
+  position: absolute;
+  inset: 12.5%;
+  width: 75%;
+  height: 75%;
   object-fit: cover;
   border-radius: 50%;
-  background: linear-gradient(180deg, #efe9dc 0%, #cfc6b3 100%);
+  background: linear-gradient(180deg, #f1ebdd 0%, #cbbfa6 100%);
   border: 4px solid var(--brass);
-  outline: 1px solid rgba(230, 207, 162, 0.45);
-  outline-offset: 10px;
-  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
 }
-.portrait figcaption {
-  margin-top: 30px;
-  text-align: center;
+
+/* voice waveform along the bottom of the cover */
+.wave {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 110px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 12px;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+}
+.wave i {
+  flex: 1 1 0;
+  max-width: 6px;
+  min-width: 2px;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(180deg, var(--brass-light), rgba(185, 143, 77, 0.15));
+  transform-origin: bottom;
+}
+
+.rise { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
+.rise.d1 { animation-delay: .08s; } .rise.d2 { animation-delay: .16s; } .rise.d3 { animation-delay: .24s; } .rise.d4 { animation-delay: .32s; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+
+/* ---------- At a glance ---------- */
+.glance { background: var(--brass); color: var(--dusk); padding: 0; }
+.glance ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.glance li { padding: 26px 20px; display: flex; align-items: center; gap: 14px; border-left: 1px solid rgba(15, 22, 38, 0.18); }
+.glance li:first-child { border-left: 0; padding-left: 0; }
+.glance b { font-family: var(--display); font-weight: 500; font-size: 46px; line-height: 1; font-variant-numeric: tabular-nums; }
+.glance span { font-size: 13.5px; font-weight: 600; line-height: 1.35; }
+
+/* ---------- Profile ---------- */
+.profile-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 64px; margin-top: 44px; align-items: start; }
+.pull {
+  position: relative;
+  font-family: var(--display);
+  font-size: clamp(24px, 2.8vw, 32px);
+  line-height: 1.3;
+  padding: 34px 34px 36px;
+  background: var(--sheet);
+  border-radius: 4px 40px 4px 40px;
+  box-shadow: 0 20px 50px rgba(23, 30, 46, 0.08);
+}
+.pull::before {
+  content: "\201C";
+  position: absolute;
+  top: -34px; left: 22px;
+  font-size: 120px;
+  line-height: 1;
+  color: var(--brass);
+}
+.pull small { display: block; margin-top: 18px; font-family: var(--body); font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.prose { display: grid; gap: 16px; color: #2c3445; max-width: 62ch; }
+.prose p:first-child::first-letter {
+  font-family: var(--display);
+  font-size: 3.4em;
+  line-height: 0.85;
+  float: left;
+  padding: 6px 10px 0 0;
+  color: var(--brass);
+}
+
+/* ---------- Experience ---------- */
+.experience { background: var(--sand); }
+.exp { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 44px; }
+.exp li {
+  position: relative;
+  overflow: hidden;
+  background: var(--sheet);
+  padding: 30px 28px 32px;
+  border-radius: 6px;
+  border-bottom: 3px solid var(--brass);
+  transition: transform .25s, box-shadow .25s;
+}
+.exp li:hover { transform: translateY(-6px); box-shadow: 0 24px 44px rgba(23, 30, 46, 0.14); }
+.exp .num {
+  position: absolute;
+  top: -22px; right: 10px;
   font-family: var(--display);
   font-style: italic;
-  font-size: 18px;
-  line-height: 1.4;
-  color: var(--brass-light);
+  font-size: 130px;
+  line-height: 1;
+  color: rgba(185, 143, 77, 0.16);
 }
+.exp .kind { position: relative; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brass); }
+.exp h3 { position: relative; font-family: var(--display); font-weight: 500; font-size: 30px; line-height: 1.15; margin: 10px 0 12px; }
+.exp p { position: relative; font-size: 15px; color: #3a4354; }
 
-/* Sections */
-main { padding: 16px 0 0; }
-.row {
-  display: grid;
-  grid-template-columns: 210px minmax(0, 1fr);
-  gap: 40px;
-  padding: 52px 0;
-  border-bottom: 1px solid var(--rule);
+/* ---------- Specialisations ---------- */
+.spec-band {
+  color: #eef0f5;
+  background:
+    radial-gradient(700px 420px at 100% 0%, rgba(185, 143, 77, 0.16), transparent 60%),
+    var(--dusk);
 }
-.row:last-of-type { border-bottom: 0; }
-.row > h2 {
-  font-size: 12.5px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--brass);
-  padding-top: 8px;
-  line-height: 1.5;
+.spec-band .section-title em { color: var(--brass-light); }
+.spec-band .kicker { color: var(--brass-light); }
+.spec { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 44px; }
+.spec > div {
+  padding: 30px 30px 32px;
+  border: 1px solid rgba(236, 212, 164, 0.2);
+  border-radius: 8px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.015));
+  transition: border-color .25s, transform .25s;
 }
-.lede {
-  font-family: var(--display);
-  font-size: clamp(22px, 2.6vw, 27px);
-  line-height: 1.35;
-  max-width: 34em;
+.spec > div:hover { border-color: var(--brass); transform: translateY(-4px); }
+.spec .head { display: flex; align-items: center; gap: 16px; }
+.spec .icon {
+  flex: none;
+  width: 54px; height: 54px;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  background: var(--brass);
+  color: var(--dusk);
 }
-.prose { display: grid; gap: 14px; max-width: 65ch; margin-top: 22px; color: #2d3546; }
-
-/* Experience */
-.exp { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.exp li {
-  background: var(--sheet);
-  border-top: 3px solid var(--brass);
-  padding: 22px 22px 24px;
-}
-.exp .kind { font-size: 12.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-.exp h3 { font-family: var(--display); font-weight: 500; font-size: 25px; line-height: 1.2; margin: 6px 0 10px; }
-.exp p { font-size: 15px; color: #3a4354; }
-
-/* Specialisations */
-.spec { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 44px; }
-.spec h3 {
-  font-family: var(--display);
-  font-weight: 500;
-  font-size: 23px;
-  line-height: 1.25;
-  display: flex;
-  gap: 12px;
-  align-items: baseline;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--rule);
-}
-.spec h3 span { font-family: var(--body); font-size: 13px; font-weight: 700; color: var(--brass); font-variant-numeric: tabular-nums; }
-.ticks { display: grid; gap: 7px; margin-top: 14px; }
-.ticks li { position: relative; padding-left: 20px; font-size: 15.5px; color: #2d3546; }
-.ticks li::before {
+.spec .icon svg { width: 26px; height: 26px; }
+.spec h3 { font-family: var(--display); font-weight: 500; font-size: 24px; line-height: 1.2; }
+.spec .no { font-size: 12px; font-weight: 700; letter-spacing: 0.16em; color: var(--brass-light); }
+.spec ul { display: grid; gap: 9px; margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+.spec li { position: relative; padding-left: 24px; font-size: 15px; color: #d5dae5; }
+.spec li::before {
   content: "";
-  position: absolute; left: 2px; top: 0.72em;
-  width: 8px; height: 1.5px; background: var(--brass);
+  position: absolute; left: 0; top: 0.55em;
+  width: 9px; height: 9px;
+  border-right: 2px solid var(--brass-light);
+  border-bottom: 2px solid var(--brass-light);
+  transform: rotate(-45deg) scale(0.8);
 }
 
-/* Methodology */
-.method .ticks { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 44px; }
-.method .intro { max-width: 60ch; color: #2d3546; }
-.method .ticks { margin-top: 20px; }
-.note { margin-top: 22px; max-width: 60ch; font-size: 15.5px; color: var(--muted); }
-
-/* Services */
-.services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px; }
-.services h3 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
-
-/* Vision band */
-.band { background: var(--dusk); color: #eef0f4; margin-top: 8px; }
-.band .wrap {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 48px;
-  padding-top: 60px;
-  padding-bottom: 60px;
+/* ---------- Methodology ---------- */
+.method-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: end; }
+.method-head p { color: #2c3445; max-width: 52ch; }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 44px; counter-reset: step; }
+.steps li {
+  counter-increment: step;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--sheet);
+  padding: 20px 22px;
+  border-radius: 6px;
+  border-left: 3px solid var(--brass);
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.4;
+  transition: background .25s, color .25s;
 }
-.band h2 { font-size: 12.5px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass-light); margin-bottom: 14px; }
-.band p { font-family: var(--display); font-size: clamp(20px, 2.3vw, 24px); line-height: 1.4; }
-.motto {
-  grid-column: 1 / -1;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
-  padding-top: 36px;
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1;
+  color: var(--brass);
+  font-variant-numeric: tabular-nums;
 }
-.motto ol { display: flex; flex-wrap: wrap; gap: 6px 36px; }
+.steps li:hover { background: var(--dusk); color: #fff; }
+.note {
+  margin-top: 30px;
+  padding: 20px 24px;
+  border: 1px dashed var(--brass);
+  border-radius: 6px;
+  font-size: 15.5px;
+  color: #2c3445;
+}
+
+/* ---------- Services ---------- */
+.services-band { background: var(--sand); }
+.services { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 44px; }
+.panel { background: var(--sheet); border-radius: 8px; padding: 34px 32px 36px; }
+.panel.dark { background: var(--dusk); color: #eef0f5; }
+.panel h3 { font-family: var(--display); font-weight: 500; font-size: 26px; line-height: 1.2; }
+.panel .sub { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.panel.dark .sub { color: #b9c0cf; }
+.who { display: grid; gap: 0; margin-top: 22px; }
+.who li { display: flex; align-items: center; gap: 14px; padding: 13px 0; border-top: 1px solid var(--rule); font-weight: 500; font-size: 15.5px; }
+.who li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--brass); }
+.tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.tags li {
+  border: 1px solid rgba(236, 212, 164, 0.4);
+  border-radius: 999px;
+  padding: 9px 16px;
+  font-size: 14px;
+  color: #f1f3f7;
+  transition: background .2s, color .2s;
+}
+.tags li:hover { background: var(--brass); color: var(--dusk); border-color: var(--brass); }
+
+/* ---------- Vision and motto ---------- */
+.band {
+  color: #eef0f5;
+  background:
+    radial-gradient(800px 460px at 50% 120%, rgba(185, 143, 77, 0.26), transparent 62%),
+    var(--dusk);
+}
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.pair > div { padding: 30px 30px 32px; border-top: 2px solid var(--brass); background: rgba(255, 255, 255, 0.04); }
+.pair h2 { font-size: 12.5px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass-light); margin-bottom: 14px; }
+.pair p { font-family: var(--display); font-size: clamp(20px, 2.2vw, 25px); line-height: 1.4; }
+.motto { text-align: center; margin-top: 76px; }
+.motto .kicker { color: var(--brass-light); }
+.motto .kicker::after { content: ""; width: 34px; height: 1.5px; background: currentColor; }
+.motto ol { margin-top: 22px; }
 .motto li {
   font-family: var(--display);
   font-weight: 500;
-  font-size: clamp(26px, 4vw, 44px);
-  line-height: 1.15;
-  color: var(--brass-light);
+  font-size: clamp(38px, 8vw, 96px);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
 }
+.motto li:nth-child(2) { font-style: italic; font-weight: 400; color: var(--brass-light); }
 
-/* Sign-off */
-footer .wrap { padding-top: 40px; padding-bottom: 56px; }
-footer .name { font-family: var(--display); font-size: 26px; font-weight: 500; }
-footer p { color: var(--muted); font-size: 15px; }
+/* ---------- Sign-off ---------- */
+footer { background: #0a0f1b; color: #b9c0cf; }
+footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding-top: 34px; padding-bottom: 34px; }
+footer .name { font-family: var(--display); font-size: 26px; color: #fff; }
+footer p { font-size: 14.5px; }
 
-@media (max-width: 860px) {
-  .cover .wrap { grid-template-columns: 1fr; gap: 36px; padding-top: 40px; padding-bottom: 40px; }
-  .cover .wrap { text-align: center; gap: 28px; }
-  .portrait { display: contents; }
-  .portrait img { width: min(62%, 220px); justify-self: center; order: -1; margin-top: 12px; }
-  .portrait figcaption { margin-top: 0; }
+/* ---------- Smaller screens ---------- */
+@media (max-width: 900px) {
+  section { padding: 64px 0; }
+  .nav { display: none; }
+  .hero { grid-template-columns: 1fr; text-align: center; gap: 26px; padding-top: 36px; padding-bottom: 120px; }
+  .portrait { order: -1; width: min(78%, 300px); }
+  .cover .kicker { justify-content: center; }
   .roles { justify-content: center; }
-  .cover h1 { margin-top: 12px; }
-  .row { grid-template-columns: 1fr; gap: 18px; padding: 40px 0; }
-  .row > h2 { padding-top: 0; }
+  .founder { justify-content: center; text-align: left; }
+  .glance ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .glance li { padding: 20px 16px; }
+  .glance li:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .glance li:nth-child(n+3) { border-top: 1px solid rgba(15, 22, 38, 0.18); }
+  .profile-grid, .method-head { grid-template-columns: 1fr; gap: 36px; }
+  .method-head { gap: 18px; }
   .exp { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 600px) {
-  .wrap { padding: 0 18px; }
-  .spec, .services, .band .wrap, .method .ticks { grid-template-columns: 1fr; }
-  .band .wrap { gap: 32px; padding-top: 44px; padding-bottom: 44px; }
+@media (max-width: 620px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .spec, .services, .pair, .steps { grid-template-columns: 1fr; }
+  .glance b { font-size: 36px; }
+  .glance span { font-size: 12.5px; }
+  .pull { padding: 28px 24px; }
+  .panel, .spec > div { padding: 26px 22px 28px; }
+  .wave { height: 80px; gap: 4px; }
+  .motto { margin-top: 56px; }
+  footer .wrap { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rise { animation: none; }
+  .exp li, .spec > div { transition: none; }
 }
 @media print {
-  body { background: #fff; font-size: 11pt; }
-  .cover, .band { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .row, .exp li, .spec > div { break-inside: avoid; }
-  .row { padding: 28px 0; }
+  .cover, .band, .spec-band, .glance, .panel.dark, footer { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .exp li, .spec > div, .steps li, .panel { break-inside: avoid; }
+  section { padding: 40px 0; }
+  .wave, .nav { display: none; }
 }
 </style>
 </head>
 <body>
 
-<header class="cover">
-  <div class="wrap">
+<header class="cover" id="top">
+  <div class="wrap topbar">
+    <a class="brand" href="#top"><span class="mono">SL</span>Sanskriti Presentation Skills</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#profile">Profile</a>
+      <a href="#experience">Experience</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#method">Method</a>
+      <a href="#services">Services</a>
+    </nav>
+  </div>
+
+  <div class="wrap hero">
     <div>
-      <p class="eyebrow">Professional profile</p>
-      <h1>Sanskriti Lidoriya</h1>
-      <p class="title">Premium Spoken English &amp; Communication Coach</p>
-      <ul class="roles">
+      <p class="kicker rise">Professional profile</p>
+      <h1 class="rise d1">Sanskriti <em>Lidoriya</em></h1>
+      <p class="title rise d2">Premium Spoken English &amp; Communication Coach</p>
+      <ul class="roles rise d3">
         <li>Corporate Communication Trainer</li>
         <li>Public Speaking Mentor</li>
         <li>Personality Development Trainer</li>
       </ul>
-      <p class="founder"><strong>Founder, Sanskriti Presentation Skills</strong>Bhopal, Madhya Pradesh, India</p>
+      <p class="founder rise d4"><span><strong>Founder, Sanskriti Presentation Skills</strong>Bhopal, Madhya Pradesh, India</span></p>
     </div>
-    <figure class="portrait">
+
+    <figure class="portrait rise d2">
+      <svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="172" /><circle cx="200" cy="200" r="194" stroke-dasharray="2 9" /></svg>
       <img src="headshot.png" width="460" height="460" alt="Headshot of Sanskriti Lidoriya.">
-      <figcaption>Every successful journey begins with a voice that dares to be heard.</figcaption>
     </figure>
   </div>
+
+  <div class="wave" id="wave" aria-hidden="true"></div>
 </header>
 
-<main class="wrap">
+<section class="glance" aria-label="At a glance">
+  <div class="wrap">
+    <ul>
+      <li><b>3</b><span>training settings: corporate, international, institutional</span></li>
+      <li><b>4</b><span>areas of specialisation</span></li>
+      <li><b>9</b><span>practice-based training methods</span></li>
+      <li><b>7</b><span>programmes and workshops offered</span></li>
+    </ul>
+  </div>
+</section>
 
-  <section class="row">
-    <h2>Profile</h2>
-    <div>
-      <p class="lede">I train students, aspiring professionals and corporate learners to communicate in English with confidence, clarity and professionalism.</p>
+<section id="profile">
+  <div class="wrap">
+    <p class="kicker">Profile</p>
+    <h2 class="section-title">Communication that goes <em>beyond grammar</em></h2>
+    <div class="profile-grid">
+      <blockquote class="pull" style="margin:0">
+        Every successful journey begins with a voice that dares to be heard.
+        <small>Sanskriti Lidoriya</small>
+      </blockquote>
       <div class="prose">
-        <p>I am a Spoken English Trainer, Communication Coach and the Founder of Sanskriti Presentation Skills, Bhopal. My work covers English communication, public speaking and personality development.</p>
+        <p>I am a Spoken English Trainer, Communication Coach and the Founder of Sanskriti Presentation Skills, Bhopal. I train students, aspiring professionals and corporate learners in English communication, public speaking and personality development.</p>
         <p>I have trained corporate professionals at Asifa, an IT company, students from diverse international backgrounds at Planets Park, and students at different educational institutes in Bhopal. These experiences have shown me what different learners need, from students building foundational English to working professionals who want effective workplace communication.</p>
-        <p>Effective communication goes beyond grammatical accuracy. It is the ability to organise thoughts, express ideas, engage an audience and create a meaningful impact through words, voice and body language. I design practical, interactive and result-oriented sessions to build exactly that.</p>
+        <p>Effective communication is the ability to organise thoughts, express ideas, engage an audience and create a meaningful impact through words, voice and body language. I design practical, interactive and result-oriented sessions to build exactly that.</p>
         <p>My objective is to create confident communicators who can express themselves effectively in academic, professional and social environments.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="row">
-    <h2>Training experience</h2>
+<section class="experience" id="experience">
+  <div class="wrap">
+    <p class="kicker">Training experience</p>
+    <h2 class="section-title">From classrooms to <em>corporate floors</em></h2>
     <ul class="exp">
       <li>
+        <span class="num" aria-hidden="true">1</span>
         <p class="kind">Corporate training</p>
         <h3>Asifa</h3>
         <p>Trained corporate professionals at this IT company in English communication and professional speaking skills.</p>
       </li>
       <li>
+        <span class="num" aria-hidden="true">2</span>
         <p class="kind">International student training</p>
         <h3>Planets Park</h3>
         <p>Trained students from diverse global backgrounds, focusing on English communication and speaking development.</p>
       </li>
       <li>
+        <span class="num" aria-hidden="true">3</span>
         <p class="kind">Institutional training</p>
         <h3>Institutes in Bhopal</h3>
         <p>Conducted programmes for students with an emphasis on spoken English, confidence building and communication development.</p>
       </li>
     </ul>
-  </section>
+  </div>
+</section>
 
-  <section class="row">
-    <h2>Areas of specialisation</h2>
+<section class="spec-band" id="expertise">
+  <div class="wrap">
+    <p class="kicker">Areas of specialisation</p>
+    <h2 class="section-title">Four pillars of a <em>confident communicator</em></h2>
     <div class="spec">
       <div>
-        <h3><span>01</span>English Language &amp; Communication</h3>
-        <ul class="ticks">
+        <div class="head">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span>
+          <div><p class="no">01</p><h3>English Language &amp; Communication</h3></div>
+        </div>
+        <ul>
           <li>Spoken English and fluency development</li>
           <li>Practical English grammar</li>
           <li>Vocabulary enhancement</li>
@@ -314,8 +532,11 @@ footer p { color: var(--muted); font-size: 15px; }
         </ul>
       </div>
       <div>
-        <h3><span>02</span>Corporate &amp; Business Communication</h3>
-        <ul class="ticks">
+        <div class="head">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+          <div><p class="no">02</p><h3>Corporate &amp; Business Communication</h3></div>
+        </div>
+        <ul>
           <li>Business English</li>
           <li>Workplace communication</li>
           <li>Professional email and conversation skills</li>
@@ -325,8 +546,11 @@ footer p { color: var(--muted); font-size: 15px; }
         </ul>
       </div>
       <div>
-        <h3><span>03</span>Public Speaking &amp; Presentation Skills</h3>
-        <ul class="ticks">
+        <div class="head">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg></span>
+          <div><p class="no">03</p><h3>Public Speaking &amp; Presentation Skills</h3></div>
+        </div>
+        <ul>
           <li>Stage confidence</li>
           <li>Speech preparation and delivery</li>
           <li>Presentation techniques</li>
@@ -336,8 +560,11 @@ footer p { color: var(--muted); font-size: 15px; }
         </ul>
       </div>
       <div>
-        <h3><span>04</span>Personality Development</h3>
-        <ul class="ticks">
+        <div class="head">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+          <div><p class="no">04</p><h3>Personality Development</h3></div>
+        </div>
+        <ul>
           <li>Body language and non-verbal communication</li>
           <li>Self-confidence and self-expression</li>
           <li>Professional etiquette</li>
@@ -347,37 +574,42 @@ footer p { color: var(--muted); font-size: 15px; }
         </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="row">
-    <h2>Training methodology</h2>
-    <div>
-      <div class="method">
-        <div>
-          <p class="intro">My methodology is based on practical learning and active participation rather than theoretical instruction alone. Every programme includes:</p>
-          <ul class="ticks">
-            <li>Interactive classroom sessions</li>
-            <li>Real-life communication simulations</li>
-            <li>Group discussions and debates</li>
-            <li>Role plays and situational conversations</li>
-            <li>Public speaking assignments</li>
-            <li>Reading and pronunciation exercises</li>
-            <li>Voice modulation activities</li>
-            <li>Individual performance assessment</li>
-            <li>Personalised feedback and improvement strategies</li>
-          </ul>
-        </div>
-      </div>
-      <p class="note">Each training programme is designed according to the learners' proficiency levels, institutional requirements and professional objectives.</p>
-    </div>
-  </section>
-
-  <section class="row">
-    <h2>Institutional &amp; corporate services</h2>
-    <div class="services">
+<section id="method">
+  <div class="wrap">
+    <div class="method-head">
       <div>
+        <p class="kicker">Training methodology</p>
+        <h2 class="section-title">Learning by <em>doing</em>, not by listening</h2>
+      </div>
+      <p>My methodology is based on practical learning and active participation rather than theoretical instruction alone. Every programme includes:</p>
+    </div>
+    <ol class="steps">
+      <li>Interactive classroom sessions</li>
+      <li>Real-life communication simulations</li>
+      <li>Group discussions and debates</li>
+      <li>Role plays and situational conversations</li>
+      <li>Public speaking assignments</li>
+      <li>Reading and pronunciation exercises</li>
+      <li>Voice modulation activities</li>
+      <li>Individual performance assessment</li>
+      <li>Personalised feedback and improvement strategies</li>
+    </ol>
+    <p class="note">Each training programme is designed according to the learners' proficiency levels, institutional requirements and professional objectives.</p>
+  </div>
+</section>
+
+<section class="services-band" id="services">
+  <div class="wrap">
+    <p class="kicker">Institutional &amp; corporate services</p>
+    <h2 class="section-title">Training for your <em>institution or team</em></h2>
+    <div class="services">
+      <div class="panel">
         <h3>Open to collaborating with</h3>
-        <ul class="ticks">
+        <p class="sub">Organisations I would like to work with</p>
+        <ul class="who">
           <li>Schools and educational institutions</li>
           <li>Colleges and universities</li>
           <li>IT companies and corporate organisations</li>
@@ -386,9 +618,10 @@ footer p { color: var(--muted); font-size: 15px; }
           <li>Placement and career development centres</li>
         </ul>
       </div>
-      <div>
+      <div class="panel dark">
         <h3>Programmes and workshops</h3>
-        <ul class="ticks">
+        <p class="sub">Available as training programmes or workshops</p>
+        <ul class="tags">
           <li>Spoken English and Communication Skills</li>
           <li>Personality Development</li>
           <li>Business English and Corporate Communication</li>
@@ -399,22 +632,23 @@ footer p { color: var(--muted); font-size: 15px; }
         </ul>
       </div>
     </div>
-  </section>
-
-</main>
+  </div>
+</section>
 
 <section class="band">
   <div class="wrap">
-    <div>
-      <h2>Vision</h2>
-      <p>To empower individuals with the language skills, confidence and communication abilities required to succeed in academic, professional and personal environments.</p>
-    </div>
-    <div>
-      <h2>Professional philosophy</h2>
-      <p>Communication is a skill that can be developed through the right guidance, consistent practice and constructive feedback.</p>
+    <div class="pair">
+      <div>
+        <h2>Vision</h2>
+        <p>To empower individuals with the language skills, confidence and communication abilities required to succeed in academic, professional and personal environments.</p>
+      </div>
+      <div>
+        <h2>Professional philosophy</h2>
+        <p>Communication is a skill that can be developed through the right guidance, consistent practice and constructive feedback.</p>
+      </div>
     </div>
     <div class="motto">
-      <h2>My motto</h2>
+      <p class="kicker">My motto</p>
       <ol>
         <li>Learn to speak.</li>
         <li>Build confidence.</li>
@@ -427,10 +661,22 @@ footer p { color: var(--muted); font-size: 15px; }
 <footer>
   <div class="wrap">
     <p class="name">Sanskriti Lidoriya</p>
-    <p>Premium Spoken English &amp; Communication Coach</p>
-    <p>Founder, Sanskriti Presentation Skills · Bhopal, Madhya Pradesh, India</p>
+    <p>Premium Spoken English &amp; Communication Coach<br>Founder, Sanskriti Presentation Skills · Bhopal, Madhya Pradesh, India</p>
   </div>
 </footer>
 
+<script>
+// Voice waveform: bars whose resting heights follow a few overlapped sine waves.
+(function () {
+  var wave = document.getElementById('wave');
+  var n = 90, html = '';
+  for (var i = 0; i < n; i++) {
+    var t = i / n;
+    var h = 22 + 34 * Math.abs(Math.sin(t * 9.4)) + 26 * Math.abs(Math.sin(t * 23 + 1.3)) + 18 * Math.abs(Math.sin(t * 51));
+    html += '<i style="height:' + Math.min(100, h).toFixed(0) + '%"></i>';
+  }
+  wave.innerHTML = html;
+})();
+</script>
 </body>
 </html>
