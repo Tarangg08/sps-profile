@@ -356,11 +356,11 @@ section { padding: 88px 0; }
 
 /* ---------- Sign-off ---------- */
 footer { background: #0a0f1b; color: #b9c0cf; }
-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding-top: 34px; padding-bottom: 34px; }
-footer .name { font-family: var(--display); font-size: 26px; color: #fff; }
+footer .wrap { display: flex; align-items: center; gap: 28px; padding-top: 36px; padding-bottom: 36px; }
+footer .name { font-family: var(--display); font-size: 26px; line-height: 1.2; color: #fff; margin-bottom: 8px; }
 footer p { font-size: 14.5px; }
-footer .logo { width: 190px; border-radius: 10px; background: #fff; }
-footer .name { margin-right: auto; }
+footer .logo { flex: none; width: 150px; border-radius: 10px; background: #fff; }
+footer .who-line { border-left: 1px solid rgba(255, 255, 255, 0.16); padding-left: 28px; }
 
 /* ---------- Smaller screens ---------- */
 @media (max-width: 900px) {
@@ -390,7 +390,9 @@ footer .name { margin-right: auto; }
   .pull { padding: 28px 24px; }
   .panel, .spec > div { padding: 26px 22px 28px; }
   .motto { margin-top: 56px; }
-  footer .wrap { flex-direction: column; align-items: flex-start; }
+  footer .wrap { flex-direction: column; text-align: center; gap: 22px; padding-top: 40px; padding-bottom: 40px; }
+  footer .logo { width: 170px; }
+  footer .who-line { border-left: 0; padding-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -644,8 +646,12 @@ footer .name { margin-right: auto; }
 <footer>
   <div class="wrap">
     <img class="logo" src="logo.jpg" width="1066" height="794" alt="Sanskriti Presentation Skills logo: The voice of your success.">
-    <p class="name">Sanskriti Lidoriya</p>
-    <p>Premium Spoken English &amp; Communication Coach<br>Founder, Sanskriti Presentation Skills · Bhopal, Madhya Pradesh, India</p>
+    <div class="who-line">
+      <p class="name">Sanskriti Lidoriya</p>
+      <p>Premium Spoken English &amp; Communication Coach</p>
+      <p>Founder, Sanskriti Presentation Skills</p>
+      <p>Bhopal, Madhya Pradesh, India</p>
+    </div>
   </div>
 </footer>
 
